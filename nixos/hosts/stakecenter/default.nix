@@ -9,6 +9,17 @@
   boot.loader.efi.canTouchEfiVariables = true;
 
   networking.hostName = "nixos";
+
+  # Identify the appliance's wired switch port in CNM.
+  services.lldpd = {
+    enable = true;
+    extraArgs = [
+      "-I"
+      "enp2s0"
+      "-S"
+      "steeple-stream-stakecenter"
+    ];
+  };
   networking.networkmanager.enable = true;
 
   time.timeZone = "America/New_York";
