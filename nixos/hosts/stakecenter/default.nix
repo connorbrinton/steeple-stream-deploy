@@ -214,6 +214,7 @@
   systemd.services.steeple-stream.environment = {
     NDI_CONFIG_DIR = "/etc/steeple-stream/ndi";
     STEEPLE_PTZ_MOTION_TRACE = "1";
+    STEEPLE_PTZ_FINITE_RECALL = "1";
     STEEPLE_PROFILE = "camera-control";
     STEEPLE_AUTH_MODE = "google";
     STEEPLE_GOOGLE_CLIENT_ID = "919880998796-pr2cumdobajbm3c8ekg3ilo648hsftkf.apps.googleusercontent.com";
