@@ -216,6 +216,7 @@
     STEEPLE_PTZ_MOTION_TRACE = "1";
     STEEPLE_PTZ_FINITE_RECALL = "1";
     STEEPLE_PTZ_RETARGET = "1";
+    STEEPLE_PTZ_FRAMING_CALIBRATION = "/etc/steeple-stream/camera-framing.json";
     STEEPLE_PTZ_FINITE_CAMERA_HOST = "192.168.110.145";
     STEEPLE_PROFILE = "camera-control";
     STEEPLE_AUTH_MODE = "google";
@@ -226,6 +227,8 @@
 
   # The camera's default UDP transport does not deliver media on this network.
   # Disabling the optional transports selects NDI's base single-TCP connection.
+  environment.etc."steeple-stream/camera-framing.json".source = ./camera-framing.json;
+
   environment.etc."steeple-stream/ndi/ndi-config.v1.json".text = builtins.toJSON {
     ndi = {
       rudp.recv.enable = false;
