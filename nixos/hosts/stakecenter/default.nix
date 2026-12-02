@@ -230,6 +230,7 @@
   # The camera's default UDP transport does not deliver media on this network.
   # Disabling the optional transports selects NDI's base single-TCP connection.
   environment.etc."steeple-stream/camera-framing.json".source = ./camera-framing.json;
+  systemd.services.steeple-stream.restartTriggers = [ ./camera-framing.json ];
 
   environment.etc."steeple-stream/ndi/ndi-config.v1.json".text = builtins.toJSON {
     ndi = {
