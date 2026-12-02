@@ -215,6 +215,7 @@
     NDI_CONFIG_DIR = "/etc/steeple-stream/ndi";
     STEEPLE_PTZ_MOTION_TRACE = "1";
     STEEPLE_PTZ_FINITE_RECALL = "1";
+    STEEPLE_PTZ_RETARGET = "1";
     STEEPLE_PTZ_FINITE_CAMERA_HOST = "192.168.110.145";
     STEEPLE_PROFILE = "camera-control";
     STEEPLE_AUTH_MODE = "google";
