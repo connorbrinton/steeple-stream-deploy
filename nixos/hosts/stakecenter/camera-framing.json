@@ -44,5 +44,7 @@
   "tiltRange": [
     -307,
     -67
-  ]
+  ],
+  "reframePanRange": [-1188, -675],
+  "reframeTiltRange": [-307, -36]
 }
