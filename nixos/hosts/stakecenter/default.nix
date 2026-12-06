@@ -148,6 +148,14 @@
       restartUnits = [ "cloudflared.service" ];
     };
 
+    secrets.stakecenter_panorama = {
+      sopsFile = ../../../secrets/stakecenter-panorama.png.enc;
+      format = "binary";
+      owner = "steeple-stream";
+      group = "steeple-stream";
+      mode = "0400";
+    };
+
     secrets.google_client_secret = { };
     secrets.steeple_session_secret = { };
 
@@ -218,6 +226,7 @@
     STEEPLE_PTZ_RETARGET = "1";
     STEEPLE_PTZ_POSE_ESTIMATOR = "1";
     STEEPLE_PTZ_FRAMING_TRACKER = "1";
+    STEEPLE_FRAME_PANORAMA_FILE = config.sops.secrets.stakecenter_panorama.path;
     STEEPLE_PTZ_FRAMING_CALIBRATION = "/etc/steeple-stream/camera-framing.json";
     STEEPLE_PTZ_FINITE_CAMERA_HOST = "192.168.110.145";
     STEEPLE_PROFILE = "camera-control";
