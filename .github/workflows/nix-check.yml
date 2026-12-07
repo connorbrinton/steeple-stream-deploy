@@ -14,6 +14,10 @@ jobs:
         with:
           extra_nix_config: |
             experimental-features = nix-command flakes
+      - name: Generate pinned application lock for deployment
+        run: |
+          nix flake lock --override-input steeple-stream github:connorbrinton/steeple-stream/6503797292b8e70d810efc6b905a03bc58e3bd8b
+          cat flake.lock
       - run: nix flake check
       - name: Verify packaged cloudflared version
         run: |
