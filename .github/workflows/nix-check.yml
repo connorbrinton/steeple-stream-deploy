@@ -14,10 +14,6 @@ jobs:
         with:
           extra_nix_config: |
             experimental-features = nix-command flakes
-      - name: Resolve exact application revision
-        run: |
-          nix flake lock --override-input steeple-stream github:connorbrinton/steeple-stream/ad72ddd1f108bbf47dfda9edddb718c15ec81540
-          cat flake.lock
       - run: nix flake check
       - name: Verify packaged cloudflared version
         run: |
