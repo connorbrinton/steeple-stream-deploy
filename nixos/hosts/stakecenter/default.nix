@@ -236,6 +236,7 @@
     STEEPLE_PTZ_POSE_ESTIMATOR = "1";
     STEEPLE_PTZ_FRAMING_TRACKER = "1";
     STEEPLE_PRESET_REFERENCES_FILE = config.sops.secrets.stakecenter_references.path;
+    STEEPLE_PASSIVE_CALIBRATION = "1";
     STEEPLE_FRAME_PANORAMA_FILE = config.sops.secrets.stakecenter_panorama.path;
     STEEPLE_PTZ_FRAMING_CALIBRATION = "/etc/steeple-stream/camera-framing.json";
     STEEPLE_PTZ_FINITE_CAMERA_HOST = "192.168.110.145";
