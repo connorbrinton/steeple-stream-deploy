@@ -236,6 +236,8 @@
     STEEPLE_PTZ_POSE_ESTIMATOR = "1";
     STEEPLE_PTZ_FRAMING_TRACKER = "1";
     STEEPLE_PRESET_REFERENCES_FILE = config.sops.secrets.stakecenter_references.path;
+    STEEPLE_REFERENCE_AGE = "${pkgs.age}/bin/age";
+    STEEPLE_REFERENCE_RECIPIENT = "age1jryjms3n73wlq8v30p0psmq7t5mz2pyeysk44nyjk6y3kmm80g6s640wxf";
     STEEPLE_PASSIVE_CALIBRATION = "1";
     STEEPLE_FRAME_PANORAMA_FILE = config.sops.secrets.stakecenter_panorama.path;
     STEEPLE_PTZ_FRAMING_CALIBRATION = "/etc/steeple-stream/camera-framing.json";
