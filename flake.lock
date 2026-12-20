@@ -119,11 +119,11 @@
         "nixpkgs": "nixpkgs_3"
       },
       "locked": {
-        "lastModified": 1797224068,
-        "narHash": "sha256-vChHy7IRJTnD43B0r8isE2PmGrW8+93nWevWYCYaD2Y=",
+        "lastModified": 1797778119,
+        "narHash": "sha256-DSMjRutSXwKwJ96+CCwf1lcRnEcOf+PM7NJdUOpqMKg=",
         "owner": "connorbrinton",
         "repo": "steeple-stream",
-        "rev": "afad1bd8660b0465fe6c8c5adf0de58f0dae0321",
+        "rev": "41f421ce2cbd056f199acf8b44ecb9631c287b78",
         "type": "github"
       },
       "original": {
