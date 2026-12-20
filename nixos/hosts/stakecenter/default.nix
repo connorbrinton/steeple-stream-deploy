@@ -239,6 +239,8 @@
     STEEPLE_REFERENCE_AGE = "${pkgs.age}/bin/age";
     STEEPLE_REFERENCE_RECIPIENT = "age1jryjms3n73wlq8v30p0psmq7t5mz2pyeysk44nyjk6y3kmm80g6s640wxf";
     STEEPLE_PASSIVE_CALIBRATION = "1";
+    # Chapel registration, Dec 14–20. Remove if the camera is realigned.
+    STEEPLE_PTZ_PAN_BIAS = "92";
     STEEPLE_FRAME_PANORAMA_FILE = config.sops.secrets.stakecenter_panorama.path;
     STEEPLE_PTZ_FRAMING_CALIBRATION = "/etc/steeple-stream/camera-framing.json";
     STEEPLE_PTZ_FINITE_CAMERA_HOST = "192.168.110.145";
